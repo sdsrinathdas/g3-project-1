@@ -131,7 +131,7 @@ main > section{
 /* main styles start */
 
 main{
-    max-width: 1600px;
+    max-width: 1400px;
     margin: 0px auto;
 }
 
@@ -265,7 +265,7 @@ main{
 /* footer style */
 
 footer{
-    max-width: 1600px;
+    max-width: 1400px;
     border-radius: 0.8rem;
     margin: 3rem auto;
     padding: 1rem 0px;
