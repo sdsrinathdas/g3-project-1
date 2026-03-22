@@ -1,9 +1,390 @@
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
 
-.open-sans-style {
-  font-family: "Open Sans", sans-serif;
+.work-sans-style {
+  font-family: "Work Sans", sans-serif;
   font-optical-sizing: auto;
+  font-weight: 400;
   font-style: normal;
-  font-variation-settings:
-    "wdth" 100;
 }
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+/* common style css  */
+
+.display-flex {
+    display: flex;
+}
+
+.btn-primary{
+    background: #FF900E;
+    color: #fff;
+    width: 200px;
+    border: none;
+    border-radius: 12px;
+    padding: 1rem 2rem;
+    cursor: pointer;
+}
+
+.bg-color{
+    background-color: #f9dfbe
+}
+
+.color-grey-light{
+    color: #727272
+}
+
+.color-gray{
+    color: #424242
+}
+
+.color-komola{
+    color:  #FF900E;
+}
+
+.font-45 {
+  font-size: 2.6rem;
+  font-weight: 700;
+}
+
+.font-65 {
+  font-size: 4.2rem;
+  font-weight: 700;
+}
+
+.font-18 {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+.font-16 {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.font-20 {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.font-25 {
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+main > section{
+    margin-top: 6rem;
+}
+
+/* common css end  */
+
+/* header styles start */
+
+.navbar{
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 0;
+}
+
+.nav-items{
+    gap: 5.3rem;
+}
+
+.navbar .nav-item{
+    list-style: none;
+    margin-right: 2rem;
+}
+
+.nav-links{
+    text-decoration: none;
+}
+
+.navbar, .banner{
+    max-width: 1600px;
+    margin: 0px auto;
+}
+
+.banner-content{
+    max-width : 900px;
+    padding: 2rem 0;
+    margin: 0px auto;
+    text-align: center;
+}
+
+.banner-title{
+    margin-bottom: .5rem;
+}
+
+.banner-description{
+    margin-bottom: 1.5rem;
+}
+
+.banner-img{
+    width: 100%;
+}
+
+/* header styles end */
+
+/* main styles start */
+
+main{
+    max-width: 1600px;
+    margin: 0px auto;
+}
+
+.team-section{
+    padding: 3rem 4rem;
+    width: 1600px;
+    height: auto;
+    align-items: center;
+}
+
+.team-section .team-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    gap: 1rem;
+    display: grid;;
+    grid-template-columns: repeat(2, 1fr);
+    
+}
+
+
+.team-content{
+    max-width: 650px;
+    margin-left: 7rem;
+}
+
+.team-title{
+    font-size: 3.8rem;
+    margin-bottom: 1rem;
+}
+
+.team-description{
+    margin-bottom: 1rem;
+    color: #424242;
+}
+
+.facts-hadding{
+    margin-bottom: 1rem;
+}
+
+.facts-description{
+    margin-bottom: 6rem;
+}
+
+.facts{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.facts-container{
+    border: 1px solid rgb(241, 189, 93);
+    width: 250px;
+    height: 250px;
+    line-height: 3rem;
+    text-align: center;
+    align-items: center;
+}
+
+.facts-container img{
+    width: 15%;
+}
+
+.features{
+    gap: 11.5rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.feature-container .feature-heading{
+    border-left: 3px solid rgb(233, 196, 127);
+    padding-left: 1.2rem;
+    margin-bottom: 1.8rem;
+}
+
+.feature-container .feature-desfcription{
+    margin-bottom: 2rem;
+}
+
+.feature-card{
+    padding: 2.3rem;
+    margin-bottom: 1.9rem;
+    box-shadow: 0px 20px 30px rgb(182, 175, 175);
+    border-radius: 8px;
+}
+
+.feature-img-container{
+    width: 85rem;
+    height: auto;
+}
+
+.feature-img{
+    width: 100%;
+}
+
+.feature-img-container .btn{
+    background: #FF900E;
+    color: #fff;
+    margin-top: -5rem;
+    margin-left: -6rem;
+    width: 20rem;
+    border: none;
+    border-radius: 12px;
+    padding: 1rem 2rem;
+    cursor: pointer;
+}
+
+.sponsor-continer{
+    width: 30%;
+    height: auto;
+    margin: 1.7rem auto;
+    text-align: center;
+}
+
+.sponsor-continer .sponsor-heading{
+    margin-bottom: 0.9rem;
+}
+
+.sponsor-companies{
+    justify-content: space-evenly;
+}
+
+.sponsor-companies .sponsor-img{
+    width: 100px;
+    height: auto;
+    filter: grayscale()
+}
+
+/* main styles end */
+
+/* footer style */
+
+footer{
+    max-width: 1600px;
+    border-radius: 0.8rem;
+    margin: 3rem auto;
+    padding: 1rem 0px;
+    text-align: center;
+    background-color: rgb(232, 216, 187);
+}
+
+
+
+
+
+@media screen and (max-width: 576px) {
+
+    .btn-primary{
+        width: 8rem;
+    }
+
+    .font-20{
+        font-size: 0.6rem;
+        font-weight: 600;
+    }
+
+    .header-title{
+        text-align: center;
+        margin-bottom: 1.2rem;
+    }
+    .navbar, .nav-items, .team-section, .facts, .sponsor-companies{
+        flex-direction: column;
+        text-align: center;
+        gap: 0;
+    }
+
+
+    .navbar .nav-item{
+        margin-right: 0;
+        margin-bottom: 1rem;
+    }
+
+    .banner-content{
+        padding: 0rem;
+        margin-bottom: 2rem;
+    }   
+
+    .font-65 {
+        font-size: 2.2rem;
+        font-weight: 600;
+    }
+
+    main .team-section{
+        width: 100%;
+        padding: 1rem 2rem;
+    }
+
+    main > section {
+        margin-top: 2rem;
+    }
+
+    .team-content{
+        margin-left: 0;
+    }
+
+    .team-title{
+        font-size: 2.8rem;
+    }
+
+    .team-section .team-img{
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .facts{
+        gap: 24px;
+    }
+
+    .facts-container .fact-title{
+        font-size: 1.6rem;
+    }
+
+    .sponsor-continer{
+        width: 90%;
+    }
+
+    .sponsor-continer .sponsor-heading{
+        font-size: 1.6rem;
+    }
+
+    .sponsor-companies{
+        gap: 24px;
+        align-items: center;
+    }
+
+    .features{
+        flex-direction: column;
+        padding: 2.5rem;
+        gap: 2rem;
+    }
+
+    .feature-img-container{
+        width: 25rem;
+        padding: 2rem;
+    }
+
+    .feature-img-container .btn{
+        margin-left: 3.7rem;
+        width: 13rem;
+        padding: 1rem 1rem;
+    }
+
+    footer{
+        max-width: 450px;
+    }
+}
+
+@media screen and (min-width: 577px) and (max-width: 928px) {
+    .nav-items{
+        gap: 0rem;
+    }
+    .navbar .nav-item{
+        margin-right: 0rem;
+        text-align: center;
+    }
+}
+
